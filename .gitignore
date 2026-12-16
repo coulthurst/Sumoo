@@ -1,15 +1,33 @@
+# Local caches, editor state and credentials
+.vs/
+.vscode/
+__pycache__/
+*.py[cod]
+*.blend[0-9]
+.env
+.env.*
+!.env.example
+.aws/
+.codex/
+*.pem
+*.key
+*.pfx
+# Rebuildable Unreal output (including native plugin build output)
 Binaries/
-DerivedDataCache/
 Intermediate/
+DerivedDataCache/
 Saved/
-Build/
-.vscode
-.vs
+/Saved_*/
 *.VC.db
 *.opensdf
 *.opendb
 *.sdf
 *.sln
 *.suo
-*.xcodeproj
-*.xcworkspace
+*.xcodeproj/
+*.xcworkspace/
+*.pdb
+*.log
+# Per-user editor preferences, not shared project configuration
+/Config/DefaultEditorPerProjectUserSettings.ini
+# Build resources are source inputs; retain Build/ when present.

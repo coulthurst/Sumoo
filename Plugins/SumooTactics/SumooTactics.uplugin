@@ -1,0 +1,1 @@
+{"FileVersion":3,"Version":1,"VersionName":"1.0","FriendlyName":"Sumoo Tactics","Category":"Sumoo","CanContainContent":false,"EnabledByDefault":false,"Modules":[{"Name":"SumooTactics","Type":"Runtime","LoadingPhase":"Default"}]}

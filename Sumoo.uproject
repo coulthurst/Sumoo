@@ -1,9 +1,10 @@
 {
 	"FileVersion": 3,
-	"EngineAssociation": "5.7",
+	"EngineAssociation": "5.9",
 	"Category": "",
 	"Description": "",
 	"Plugins": [
+		{"Name": "SumooTactics", "Enabled": true},
 		{
 			"Name": "ModelingToolsEditorMode",
 			"Enabled": true,
@@ -14,6 +15,13 @@
 		{
 			"Name": "GameplayStateTree",
 			"Enabled": true
+		},
+		{
+			"Name": "SumooHUDGrid",
+			"Enabled": true,
+			"SupportedTargetPlatforms": [
+				"Win64"
+			]
 		}
 	]
 }
